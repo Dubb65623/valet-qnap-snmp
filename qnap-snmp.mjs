@@ -1,4 +1,5 @@
 // qnap-snmp: Valet card for a QNAP NAS over SNMP v3 (read-only: GET/GETBULK only, never SET).
+// A community plugin (cards) for Valet, https://github.com/askvalet/valet
 // Self-contained: a pure-JS DES, because Node 17+ (OpenSSL 3) refuses des-cbc and QTS offers only CBC-DES for v3 privacy.
 // OIDs come from QNAP's NAS.mib (enterprises 55062). MIT License, see LICENSE.
 import dgram from 'node:dgram';

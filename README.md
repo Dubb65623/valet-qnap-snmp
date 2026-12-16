@@ -1,5 +1,7 @@
 # Valet Homepage: QNAP NAS health via SNMP
 
+> **These are cards for [Valet](https://github.com/askvalet/valet)**, the self-hosted homelab homepage. You need a running Valet to use them; this repo is a community plugin, not part of Valet itself.
+
 A plugin for [Valet](https://github.com/askvalet/valet), the self-hosted homelab homepage, that adds a card for a QNAP NAS:
 
 - **% full** for each volume, amber at 80% and red at 90%
@@ -10,6 +12,8 @@ A plugin for [Valet](https://github.com/askvalet/valet), the self-hosted homelab
 It reads the NAS over **SNMP v3** and only asks questions (GET and GETBULK); it never sends SET. It's a single file with no dependencies: the SNMP v3 client (USM with SHA/MD5 authentication and DES/AES-128 privacy) is written in plain Node.
 
 The card also comes with a read-only assistant tool, `nas_storage`, so Valet's assistant can answer "how full is the NAS?".
+
+Companion: [valet-cisco-snmp](https://github.com/Dubb65623/valet-cisco-snmp) does the same for a Cisco switch.
 
 ## Why SNMP
 
