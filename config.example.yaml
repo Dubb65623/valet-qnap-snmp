@@ -1,0 +1,20 @@
+# Add to your Valet config.yaml under `integrations:`. Secrets stay in .env as ${NAME}.
+integrations:
+  nas:
+    type: qnap-snmp
+    host: 192.168.1.50            # the NAS address, as reached from the Valet container
+    href: https://192.168.1.50    # where the card links (optional)
+    user: ${QNAP_SNMP_USER}
+    authProto: SHA                # SHA or MD5, as set in QTS
+    authPass: ${QNAP_SNMP_AUTH_PASS}
+    privProto: DES                # DES (QTS's "CBC-DES") or AES
+    privPass: ${QNAP_SNMP_PRIV_PASS}
+    title: NAS
+    # warnPct: 80                 # volume % full that turns the card amber
+    # badPct: 90                  # ... and red
+    # hotDiskC: 50                # disk temperature that turns a disk amber
+    # interval: 120000            # refresh, in ms
+
+layout:
+  Home:
+    widgets: [nas.storage]

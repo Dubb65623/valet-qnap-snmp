@@ -1,0 +1,3 @@
+.env
+*.mib
+node_modules/
